@@ -1,0 +1,799 @@
+{
+  "id": "55c27ad2-aa94-4837-8396-d6f62d4d57d2",
+  "version": "2.0",
+  "name": "tutorialsninja",
+  "url": "https://tutorialsninja.com/demo/index.php?",
+  "tests": [{
+    "id": "976dd08f-5d5f-4f93-9f6f-5cb0e35e9058",
+    "name": "Untitled",
+    "commands": []
+  }, {
+    "id": "6a2580bf-68b1-42f1-ad7a-d2e33fb3592e",
+    "name": "test 1",
+    "commands": [{
+      "id": "56d0f517-d1aa-440e-a8c4-5ac7a3ba812d",
+      "comment": "",
+      "command": "open",
+      "target": "https://tutorialsninja.com/demo/index.php?",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d271cb8a-66f5-4715-afe7-11f480c4372a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5650e332-83c0-4095-b8bb-2801953b086f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.navbar-header",
+      "targets": [
+        ["css=.navbar-header", "css:finder"],
+        ["xpath=//nav[@id='menu']/div", "xpath:idRelative"],
+        ["xpath=//div/nav/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "262d13b0-8148-4f88-8205-d7c8acd78871",
+      "comment": "",
+      "command": "click",
+      "target": "css=.swiper-viewport:nth-child(1) .swiper-button-prev",
+      "targets": [
+        ["css=.swiper-viewport:nth-child(1) .swiper-button-prev", "css:finder"],
+        ["xpath=//div[@id='content']/div/div[3]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "33396735-6ad5-45fd-9dd5-ed17350b3166",
+      "comment": "",
+      "command": "click",
+      "target": "css=.swiper-viewport:nth-child(1) .swiper-button-prev",
+      "targets": [
+        ["css=.swiper-viewport:nth-child(1) .swiper-button-prev", "css:finder"],
+        ["xpath=//div[@id='content']/div/div[3]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "25c6aa7c-daa6-4617-bb26-af320281db30",
+      "comment": "",
+      "command": "click",
+      "target": "css=.swiper-viewport:nth-child(1) .swiper-button-prev",
+      "targets": [
+        ["css=.swiper-viewport:nth-child(1) .swiper-button-prev", "css:finder"],
+        ["xpath=//div[@id='content']/div/div[3]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "82dea3d7-34c2-400e-96cd-7eda4b9fc6e7",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "css=.swiper-viewport:nth-child(1) .swiper-button-prev",
+      "targets": [
+        ["css=.swiper-viewport:nth-child(1) .swiper-button-prev", "css:finder"],
+        ["xpath=//div[@id='content']/div/div[3]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b44ccb7-34f3-46cc-a196-d3f218df458a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.swiper-viewport:nth-child(1) .swiper-button-prev",
+      "targets": [
+        ["css=.swiper-viewport:nth-child(1) .swiper-button-prev", "css:finder"],
+        ["xpath=//div[@id='content']/div/div[3]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2211eaa4-5224-42e0-b6db-fe8a46f9576a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.swiper-viewport:nth-child(1) .swiper-button-prev",
+      "targets": [
+        ["css=.swiper-viewport:nth-child(1) .swiper-button-prev", "css:finder"],
+        ["xpath=//div[@id='content']/div/div[3]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ff7d09cc-c9e9-43f8-8e43-de0abc46f8af",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "css=.swiper-viewport:nth-child(1) .swiper-button-prev",
+      "targets": [
+        ["css=.swiper-viewport:nth-child(1) .swiper-button-prev", "css:finder"],
+        ["xpath=//div[@id='content']/div/div[3]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "09ff282c-b3f7-4e3a-84bd-12764db68e95",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=.fa-bars",
+      "targets": [
+        ["css=.fa-bars", "css:finder"],
+        ["xpath=//nav[@id='menu']/div/button/i", "xpath:idRelative"],
+        ["xpath=//nav/div/button/i", "xpath:position"]
+      ],
+      "value": "5,5.98333740234375"
+    }, {
+      "id": "0498694e-ca61-4740-b15c-51d1fc1e8d90",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=.fa-bars",
+      "targets": [
+        ["css=.fa-bars", "css:finder"],
+        ["xpath=//nav[@id='menu']/div/button/i", "xpath:idRelative"],
+        ["xpath=//nav/div/button/i", "xpath:position"]
+      ],
+      "value": "5,5.98333740234375"
+    }, {
+      "id": "4c5f2977-ab82-47f3-aba3-4bebca45cf5d",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=.fa-bars",
+      "targets": [
+        ["css=.fa-bars", "css:finder"],
+        ["xpath=//nav[@id='menu']/div/button/i", "xpath:idRelative"],
+        ["xpath=//nav/div/button/i", "xpath:position"]
+      ],
+      "value": "5,5.98333740234375"
+    }, {
+      "id": "077d8e37-bf36-4e2b-8682-1162164f86b5",
+      "comment": "",
+      "command": "click",
+      "target": "css=body",
+      "targets": [
+        ["css=body", "css:finder"],
+        ["xpath=//body", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a0cc9ad2-fead-4d2a-b643-4dbd0905ce26",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-bars",
+      "targets": [
+        ["css=.fa-bars", "css:finder"],
+        ["xpath=//nav[@id='menu']/div/button/i", "xpath:idRelative"],
+        ["xpath=//nav/div/button/i", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1b21760-ed1d-410c-9f36-db991e2ded71",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Desktops",
+      "targets": [
+        ["linkText=Desktops", "linkText"],
+        ["css=.dropdown:nth-child(1) > .dropdown-toggle", "css:finder"],
+        ["xpath=//a[contains(text(),'Desktops')]", "xpath:link"],
+        ["xpath=//nav[@id='menu']/div[2]/ul/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://tutorialsninja.com/demo/index.php?route=product/category&path=20')]", "xpath:href"],
+        ["xpath=//nav/div[2]/ul/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Desktops')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e9e2fce7-ecd4-4ee8-bec8-dffdc98256b6",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Mac (1)",
+      "targets": [
+        ["linkText=Mac (1)", "linkText"],
+        ["css=.open li:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Mac (1)')]", "xpath:link"],
+        ["xpath=//nav[@id='menu']/div[2]/ul/li/div/div/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27')]", "xpath:href"],
+        ["xpath=//li/div/div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Mac (1)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "41fbd896-5447-4687-9866-1df531fef3ab",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-279.58331298828125"
+    }, {
+      "id": "146b1e13-aca5-4c91-943a-142b659a8c71",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-279.58331298828125"
+    }, {
+      "id": "49520355-9e89-4b1d-b5d7-b530cc895d9d",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-279.58331298828125"
+    }, {
+      "id": "caeb87fb-dcaa-40f8-a73d-843658760b0e",
+      "comment": "",
+      "command": "click",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "01e468cd-4ec8-4159-a5fb-5c45d1878fcc",
+      "comment": "",
+      "command": "select",
+      "target": "id=input-sort",
+      "targets": [],
+      "value": "label=Name (A - Z)"
+    }, {
+      "id": "37372bbd-1ec7-4d6b-85dc-826efd50407e",
+      "comment": "",
+      "command": "click",
+      "target": "css=#input-sort > option:nth-child(2)",
+      "targets": [
+        ["css=#input-sort > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27&sort=pd.name&order=ASC']", "xpath:attributes"],
+        ["xpath=//select[@id='input-sort']/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Name (A - Z)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "89d61bf5-5e6e-4249-9692-3ba30412b593",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,676)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9257d1d6-eddf-4ff2-8416-0372a0594503",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button-group .fa-shopping-cart",
+      "targets": [
+        ["css=.button-group .fa-shopping-cart", "css:finder"],
+        ["xpath=//div[@id='content']/div[2]/div/div/div[2]/div[2]/button/i", "xpath:idRelative"],
+        ["xpath=//div[2]/button/i", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ddae6676-b8c2-4b4e-93eb-c4eb5d7da159",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,733)",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "755e2ccc-e6fa-4e8b-ba3c-dac56a212925",
+    "name": "test2",
+    "commands": [{
+      "id": "38ebdeaa-ddec-4396-9cdb-99ab6eb5a989",
+      "comment": "",
+      "command": "open",
+      "target": "https://tutorialsninja.com/demo/index.php?",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6d00fa74-fe4d-45f3-92f0-4c2a02dc4db1",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x672",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "70607dff-def2-43bb-84ec-350cab98ec6d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-bars",
+      "targets": [
+        ["css=.fa-bars", "css:finder"],
+        ["xpath=//nav[@id='menu']/div/button/i", "xpath:idRelative"],
+        ["xpath=//nav/div/button/i", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c64cd4c5-ef3c-4442-8e1d-8703c94c8c26",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Desktops",
+      "targets": [
+        ["linkText=Desktops", "linkText"],
+        ["css=.dropdown:nth-child(1) > .dropdown-toggle", "css:finder"],
+        ["xpath=//a[contains(text(),'Desktops')]", "xpath:link"],
+        ["xpath=//nav[@id='menu']/div[2]/ul/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://tutorialsninja.com/demo/index.php?route=product/category&path=20')]", "xpath:href"],
+        ["xpath=//nav/div[2]/ul/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Desktops')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "bba9a184-de4d-4b92-a95b-d4d797753737",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Mac (1)",
+      "targets": [
+        ["linkText=Mac (1)", "linkText"],
+        ["css=.open li:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Mac (1)')]", "xpath:link"],
+        ["xpath=//nav[@id='menu']/div[2]/ul/li/div/div/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27')]", "xpath:href"],
+        ["xpath=//li/div/div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Mac (1)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ed427472-128f-4c66-bda1-29bb9d9e677c",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-268.58331298828125"
+    }, {
+      "id": "3c10eae4-2106-42ad-9976-171c375ef4e5",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-268.58331298828125"
+    }, {
+      "id": "125ab24f-678a-406b-bf5c-0d84773215a4",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-268.58331298828125"
+    }, {
+      "id": "2474af5a-f2a5-4d25-a9a9-49a0d6d23a0f",
+      "comment": "",
+      "command": "click",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cfbcfbb4-d01d-4a85-a688-ab57174c760a",
+      "comment": "",
+      "command": "select",
+      "target": "id=input-sort",
+      "targets": [],
+      "value": "label=Name (A - Z)"
+    }, {
+      "id": "f202cefc-b05c-4dab-b37f-8c7ddf760f87",
+      "comment": "",
+      "command": "click",
+      "target": "css=#input-sort > option:nth-child(2)",
+      "targets": [
+        ["css=#input-sort > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27&sort=pd.name&order=ASC']", "xpath:attributes"],
+        ["xpath=//select[@id='input-sort']/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Name (A - Z)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "672221c1-1e8d-4fe2-9f82-8c0b1bcdcb1d",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,565)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e4b95493-a57d-4f3a-bb86-f3eb9a730ace",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button-group > button:nth-child(1)",
+      "targets": [
+        ["css=.button-group > button:nth-child(1)", "css:finder"],
+        ["xpath=(//button[@type='button'])[10]", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div[2]/div/div/div[2]/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3b2a6f7f-3ab2-402c-9362-53e813023116",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,623)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a0a8748e-0a7e-4184-8fd6-9fb3f137d513",
+      "comment": "",
+      "command": "click",
+      "target": "name=search",
+      "targets": [
+        ["name=search", "name"],
+        ["css=.input-lg", "css:finder"],
+        ["xpath=//input[@name='search']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c9be6482-6ebb-45c0-8b39-dbc1a367ffbe",
+      "comment": "",
+      "command": "type",
+      "target": "name=search",
+      "targets": [
+        ["name=search", "name"],
+        ["css=.input-lg", "css:finder"],
+        ["xpath=//input[@name='search']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "mobile"
+    }, {
+      "id": "9c624309-57a4-4b91-b6e1-336fb77e8758",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=search",
+      "targets": [
+        ["name=search", "name"],
+        ["css=.input-lg", "css:finder"],
+        ["xpath=//input[@name='search']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "f3f42aae-b174-48ef-a450-b31911fdae89",
+      "comment": "",
+      "command": "click",
+      "target": "id=input-search",
+      "targets": [
+        ["id=input-search", "id"],
+        ["css=#input-search", "css:finder"],
+        ["xpath=//input[@id='input-search']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2528d418-7a9f-40c8-9883-fe9dae827d80",
+      "comment": "",
+      "command": "type",
+      "target": "id=input-search",
+      "targets": [
+        ["id=input-search", "id"],
+        ["css=#input-search", "css:finder"],
+        ["xpath=//input[@id='input-search']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4e4af87e-3364-4758-8113-1fd30ebe53d9",
+      "comment": "",
+      "command": "click",
+      "target": "css=p > .checkbox-inline",
+      "targets": [
+        ["css=p > .checkbox-inline", "css:finder"],
+        ["xpath=//div[@id='content']/p/label", "xpath:idRelative"],
+        ["xpath=//p/label", "xpath:position"],
+        ["xpath=//label[contains(.,'Search in product descriptions')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "29cea43a-34e2-409b-8067-eb1fcafb60c6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-bars",
+      "targets": [
+        ["css=.fa-bars", "css:finder"],
+        ["xpath=//nav[@id='menu']/div/button/i", "xpath:idRelative"],
+        ["xpath=//nav/div/button/i", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2b77997f-5acf-472e-934d-19c57a823cc8",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Desktops",
+      "targets": [
+        ["linkText=Desktops", "linkText"],
+        ["css=.dropdown:nth-child(1) > .dropdown-toggle", "css:finder"],
+        ["xpath=//a[contains(text(),'Desktops')]", "xpath:link"],
+        ["xpath=//nav[@id='menu']/div[2]/ul/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://tutorialsninja.com/demo/index.php?route=product/category&path=20')]", "xpath:href"],
+        ["xpath=//nav/div[2]/ul/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Desktops')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6a6206a1-e07c-428d-acc6-581fbea5835a",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Mac (1)",
+      "targets": [
+        ["linkText=Mac (1)", "linkText"],
+        ["css=.open li:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Mac (1)')]", "xpath:link"],
+        ["xpath=//nav[@id='menu']/div[2]/ul/li/div/div/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27')]", "xpath:href"],
+        ["xpath=//li/div/div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Mac (1)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "1612cdda-db66-4f32-906e-7decf8579fc2",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-341.58331298828125"
+    }, {
+      "id": "109a057b-df84-4d09-bfe7-a7807743656a",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-341.58331298828125"
+    }, {
+      "id": "54b0fd18-2271-42b9-8dc8-40ff47349948",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": "-79.01666259765625,-341.58331298828125"
+    }, {
+      "id": "035178a4-bb9b-4a00-acbe-4af6d3bdf06d",
+      "comment": "",
+      "command": "click",
+      "target": "id=input-sort",
+      "targets": [
+        ["id=input-sort", "id"],
+        ["css=#input-sort", "css:finder"],
+        ["xpath=//select[@id='input-sort']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div[3]/div/select", "xpath:idRelative"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "968611c7-bd5e-4f96-9de8-4403e77e5049",
+      "comment": "",
+      "command": "select",
+      "target": "id=input-sort",
+      "targets": [],
+      "value": "label=Name (A - Z)"
+    }, {
+      "id": "e89c593a-c51e-441c-b9b2-a23a0ad1a677",
+      "comment": "",
+      "command": "click",
+      "target": "css=#input-sort > option:nth-child(2)",
+      "targets": [
+        ["css=#input-sort > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27&sort=pd.name&order=ASC']", "xpath:attributes"],
+        ["xpath=//select[@id='input-sort']/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Name (A - Z)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4b679882-ee1e-4cc6-8c12-89070c100a34",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,521)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8d0a4220-cb83-45c1-919d-f3c6fef9f535",
+      "comment": "",
+      "command": "click",
+      "target": "css=.button-group > button:nth-child(1)",
+      "targets": [
+        ["css=.button-group > button:nth-child(1)", "css:finder"],
+        ["xpath=(//button[@type='button'])[10]", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div[2]/div/div/div[2]/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "29c99f2d-aaf1-436e-a5f0-4c106d54a36d",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,632)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c78986bc-da91-49b7-ba7a-273678b0989e",
+      "comment": "",
+      "command": "click",
+      "target": "name=search",
+      "targets": [
+        ["name=search", "name"],
+        ["css=.input-lg", "css:finder"],
+        ["xpath=//input[@name='search']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "795f46bb-a4ca-45fb-ae81-9feecd7c7892",
+      "comment": "",
+      "command": "type",
+      "target": "name=search",
+      "targets": [
+        ["name=search", "name"],
+        ["css=.input-lg", "css:finder"],
+        ["xpath=//input[@name='search']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "mobile"
+    }, {
+      "id": "c2ac0c4b-4ad4-48ca-adc5-b06c5e018db2",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=search",
+      "targets": [
+        ["name=search", "name"],
+        ["css=.input-lg", "css:finder"],
+        ["xpath=//input[@name='search']", "xpath:attributes"],
+        ["xpath=//div[@id='search']/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "ce942a79-32dc-406c-ab44-afcbd0335564",
+      "comment": "",
+      "command": "click",
+      "target": "id=input-search",
+      "targets": [
+        ["id=input-search", "id"],
+        ["css=#input-search", "css:finder"],
+        ["xpath=//input[@id='input-search']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0f1f6892-e68d-431f-bc4f-862652a52413",
+      "comment": "",
+      "command": "click",
+      "target": "id=input-search",
+      "targets": [
+        ["id=input-search", "id"],
+        ["css=#input-search", "css:finder"],
+        ["xpath=//input[@id='input-search']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bc2ed9e0-5cef-487a-b991-b98d700b260a",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "id=input-search",
+      "targets": [
+        ["id=input-search", "id"],
+        ["css=#input-search", "css:finder"],
+        ["xpath=//input[@id='input-search']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0f145e07-2ed1-4915-b2a0-99db8713a4e0",
+      "comment": "",
+      "command": "type",
+      "target": "id=input-search",
+      "targets": [
+        ["id=input-search", "id"],
+        ["css=#input-search", "css:finder"],
+        ["xpath=//input[@id='input-search']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c480af81-e0c8-4eec-9685-a6d35f2a8629",
+      "comment": "",
+      "command": "click",
+      "target": "id=description",
+      "targets": [
+        ["id=description", "id"],
+        ["name=description", "name"],
+        ["css=#description", "css:finder"],
+        ["xpath=//input[@id='description']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/p/label/input", "xpath:idRelative"],
+        ["xpath=//p/label/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e9102bee-9fdb-49d1-b3a5-3fcdedf59918",
+      "comment": "",
+      "command": "click",
+      "target": "id=button-search",
+      "targets": [
+        ["id=button-search", "id"],
+        ["css=#button-search", "css:finder"],
+        ["xpath=//input[@id='button-search']", "xpath:attributes"],
+        ["xpath=//div[@id='content']/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "15fca544-2cac-4dca-a95e-16e7c0c9aa04",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["976dd08f-5d5f-4f93-9f6f-5cb0e35e9058"]
+  }],
+  "urls": ["https://tutorialsninja.com/demo/index.php?"],
+  "plugins": []
+}
